@@ -1,6 +1,6 @@
 De Javascript library/API zorgt ervoor dat je makkelijk Smartschool in je website kunt implementeren.
 # Classes #
-## Sensor #
+## SmSc.Sensor #
 De sensor class gebruik je om een sensor te definieren.
 ### Velden #
 * **id** type: `Number`  
@@ -31,7 +31,7 @@ var sensor = new SmSc.Sensor(null, 'school', 'thermometer');
 // Voeg de sensor aan de database toe
 sensor.Insert();
 ```
-## Reading  
+## SmSc.Reading  
 De reading class gebruik je om nieuwe readings aan te maken, deze class is meestal niet nodig.  
 ### Velden  
 * **sensor** type: `SmSc.Sensor`  
@@ -57,7 +57,7 @@ Callback is niet verplicht.
 sensor.reading = 3;
 ```
 
-## Credentials  
+## SmSc.Credentials  
 De credentials class wordt gebruikt voor authenticatie,
 dit wordt grotendeels automatisch gedaan.
 Je hoeft alleen `SmSc.credentials` in te stellen.
@@ -95,3 +95,12 @@ credentials.Verify(function(valid, err) {
 ## getSensors(callback)  
 Haal een lijst met alle sensoren op uit de database.
 Callback krijgt twee argumenten, `sensors` en `error`.
+
+# Velden #
+## SmSc.url type: `String`  
+De URL van de server.
+
+## SmSc.credentials type: `SmSc.Credentials`  
+De logingegevens van de gebruiker.  
+__Pas op! De naam is hoofdletter gevoelig!  
+`SmSc.credentials` is anders dan `SmSc.Credentials`!__
