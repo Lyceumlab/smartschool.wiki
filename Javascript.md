@@ -104,3 +104,6 @@ De URL van de server.
 De logingegevens van de gebruiker.  
 __Pas op! De naam is hoofdletter gevoelig!  
 `SmSc.credentials` is anders dan `SmSc.Credentials`!__
+
+## SmSc.displayTypes type: `Object`  
+De display types, dit regelt Thomas, gewoon niet aankomen.
