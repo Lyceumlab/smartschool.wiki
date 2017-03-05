@@ -106,4 +106,11 @@ __Pas op! De naam is hoofdletter gevoelig!
 `SmSc.credentials` is anders dan `SmSc.Credentials`!__
 
 ## SmSc.displayTypes type: `Object`  
-De display types, dit regelt Thomas, gewoon niet aankomen.
+De display types, zie [deze pagina](https://github.com/Lyceumlab/smartschool/wiki/Datatypes).  
+Als je nieuwe types wil toevoegen, voeg dan een functie aan `SmSc.displayTypes` toe.  
+### Voorbeeld
+```javascript
+SmSc.displayTypes.timer = function(sensor) {
+return new Date(sensor.reading.value * 1000);
+}
+```
